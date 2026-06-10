@@ -51,6 +51,7 @@ category_sales.plot(kind="bar")
 
 plt.title("Sales by Category")
 plt.xlabel("Category")
-plt.ylabel("Sales")
+plt.ylabel("Total Sales")
+plt.tight_layout()
 
 plt.show()
